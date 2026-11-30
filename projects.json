@@ -1,0 +1,868 @@
+[
+  {
+    "file": "firmfactor.html",
+    "title": "FirmFactor",
+    "category": "data",
+    "label": "Projet 5A · NLP & pipeline de données",
+    "description": "Une plateforme en cours de développement pour collecter des avis clients, analyser les sentiments et transformer la réputation numérique en indicateurs exploitables.",
+    "tags": [
+      "Python",
+      "Scrapy",
+      "Supabase",
+      "FastAPI"
+    ],
+    "mark": "FF",
+    "note": "Projet en cours",
+    "links": [
+      {
+        "url": "https://github.com/Warren27026/FirmFactor",
+        "label": "Consulter le dépôt"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Contexte et objectif",
+        "paragraphs": [
+          "FirmFactor est un projet de cinquième année consacré à l’analyse des avis en ligne dans le commerce, le voyage et la livraison. L’objectif est d’aider les clients à comparer des établissements et les commerçants à comprendre leurs points forts et les irritants récurrents."
+        ]
+      },
+      {
+        "title": "Collecte, préparation et architecture",
+        "paragraphs": [
+          "Le dépôt comprend un scraper Trustpilot, des scripts de nettoyage et d’import dans Supabase, un schéma PostgreSQL et une base d’API FastAPI. La préparation des textes sert à constituer un corpus exploitable et à documenter les indicateurs de réputation.",
+          "Un jeu d’environ 500 avis a été préparé pour l’annotation manuelle afin de disposer de références pour l’évaluation des modèles. Le travail en équipe associe collecte, réflexion sur les indicateurs et conception des parcours utilisateurs."
+        ]
+      },
+      {
+        "title": "Développement en cours",
+        "paragraphs": [
+          "L’analyse de sentiment, l’identification des aspects et la restitution mobile font partie des prochaines étapes. Les modèles de référence doivent être comparés avant de retenir des méthodes plus complexes. Les objectifs d’évaluation du projet sont des cibles de travail ; ils ne sont pas présentés comme des résultats déjà atteints."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "assurance-auto.html",
+    "title": "Ciblage assurance automobile",
+    "category": "data",
+    "label": "Machine learning · Application métier",
+    "mark": "381 k+",
+    "note": "Observations analysées",
+    "tags": [
+      "Python",
+      "Scikit-learn",
+      "Streamlit",
+      "Plotly"
+    ],
+    "description": "Une analyse de plus de 381 000 observations, prolongée par un dashboard Streamlit pour explorer les profils, consulter les scores et exporter des listes de contacts prioritaires.",
+    "links": [
+      {
+        "url": "https://github.com/Warren27026/assurance-auto-dashboard",
+        "label": "Consulter le dépôt"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Problème et objectif",
+        "paragraphs": [
+          "Le projet vise à identifier des profils susceptibles de souscrire une assurance automobile pour orienter une démarche de ciblage. L’étude porte sur plus de 381 000 observations et combine analyse exploratoire et comparaison de modèles de classification."
+        ]
+      },
+      {
+        "title": "Du modèle à l’application",
+        "paragraphs": [
+          "Le tableau de bord Streamlit comporte cinq espaces : vue d’ensemble, qualité des données, exploration, ciblage et prédiction. Les filtres permettent d’examiner les profils, les caractéristiques des véhicules et les relations entre variables.",
+          "La page de ciblage consulte les scores précalculés du modèle optimisé et propose des listes de clients prioritaires exportables en CSV. La simulation de score dans l’interface utilise les taux historiques ; elle ne réentraîne pas le modèle et ne constitue pas son inférence en direct."
+        ]
+      },
+      {
+        "title": "Apports et livrables",
+        "paragraphs": [
+          "Cette réalisation relie une analyse de données à une interface exploitable pour explorer et prioriser des contacts. Le travail porte autant sur la présentation et l’interprétation des résultats que sur la modélisation, en gardant visible la différence entre score de modèle et simulation exploratoire."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "prediction-boursiere.html",
+    "title": "Prévision boursière par IA",
+    "category": "data",
+    "label": "Projet collectif · Séries temporelles",
+    "description": "Un projet collectif de prévision à J+1 associant données de marché, analyse financière et comparaison de réseaux de neurones, avec un travail sur le sentiment FinBERT.",
+    "tags": [
+      "Python",
+      "PyTorch",
+      "Transformer",
+      "FinBERT"
+    ],
+    "mark": "J+1",
+    "note": "Séries temporelles",
+    "links": [
+      {
+        "url": "https://github.com/Warren27026/pipeline_collecte_donnees",
+        "label": "Voir le pipeline de données"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Contexte et contribution",
+        "paragraphs": [
+          "Ce projet collectif vise à étudier la prévision des valeurs boursières à J+1 à partir de données de marché et d’informations de sentiment. Ma contribution porte sur l’analyse financière, la participation au pipeline initial de huit actifs et le développement du Transformer avec intégration du sentiment FinBERT."
+        ]
+      },
+      {
+        "title": "Démarche de modélisation",
+        "paragraphs": [
+          "Les séries sont collectées, nettoyées et enrichies avant la constitution des fenêtres utilisées par les modèles. Le travail compare plusieurs approches, notamment LSTM et Transformer, pour étudier la capacité des réseaux à exploiter les dépendances temporelles.",
+          "La séparation chronologique des données d’apprentissage, de validation et de test permet de confronter les modèles à des observations ultérieures. L’analyse porte à la fois sur les erreurs de prévision et sur le comportement des modèles selon les périodes."
+        ]
+      },
+      {
+        "title": "Apports du projet",
+        "paragraphs": [
+          "Cette réalisation relie préparation de données, analyse financière et deep learning dans une même démarche expérimentale. Elle m’a permis de travailler sur le passage d’un jeu de données brut à une entrée de modèle et sur l’interprétation des résultats en équipe."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "pipeline-financier.html",
+    "title": "Pipeline de données financières",
+    "category": "data",
+    "label": "Data engineering · Automatisation",
+    "mark": "ETL",
+    "note": "Collecter · Nettoyer · Enrichir",
+    "tags": [
+      "Python",
+      "Pandas",
+      "yfinance",
+      "GitHub Actions"
+    ],
+    "description": "Un pipeline de collecte et de préparation de séries financières : nettoyage, calcul d’indicateurs techniques et export de jeux de données destinés à l’analyse et à la modélisation.",
+    "links": [
+      {
+        "url": "https://github.com/Warren27026/pipeline_collecte_donnees",
+        "label": "Consulter le dépôt"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Objectif et place dans le projet",
+        "paragraphs": [
+          "Ce pipeline prépare les données utilisées dans un projet de prévision boursière. Cette fiche présente le volet collecte et transformation, complémentaire au travail de comparaison des modèles."
+        ]
+      },
+      {
+        "title": "Collecte et transformation",
+        "paragraphs": [
+          "Les données de marché proviennent de yfinance et Tiingo. Le traitement normalise les dates, trie les observations, traite les doublons et les valeurs manquantes et produit des fichiers CSV par actif ainsi que des fichiers consolidés.",
+          "Les séries sont enrichies d’indicateurs tels que les bandes de Bollinger, le RSI, le MACD et les rendements. Les variables cibles du lendemain permettent de préparer des jeux de données pour la modélisation."
+        ]
+      },
+      {
+        "title": "Automatisation et livrables",
+        "paragraphs": [
+          "Un workflow GitHub Actions est présent dans le dépôt pour automatiser le pipeline. Les sorties comprennent des fichiers de données, des indicateurs et des scripts d’analyse de signaux.",
+          "Le projet m’a permis de relier l’acquisition de données externes à des traitements reproductibles et à une structure de sortie utilisable par d’autres étapes de la chaîne data."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "projet-data-7.html",
+    "title": "Dashboard commercial",
+    "category": "data",
+    "label": "Power BI · Visualisation",
+    "image": "tableau_de_borrd_1.PNG",
+    "description": "Un tableau de bord Power BI sur Global Superstore pour suivre les ventes, explorer les tendances saisonnières et comparer les performances des régions.",
+    "tags": [
+      "Power BI",
+      "KPI",
+      "Reporting"
+    ],
+    "images": [
+      "tableau_de_borrd_1.PNG",
+      "tableau_de_borrd_2.PNG",
+      "tableau_de_borrd_3.PNG",
+      "tableau_de_borrd_4.PNG"
+    ],
+    "links": [
+      {
+        "url": "https://github.com/Warren27026/Projet-data/tree/main/Projet_7_Tableau_Bord",
+        "label": "Voir le projet"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Besoin et données",
+        "paragraphs": [
+          "À partir du jeu de données Global Superstore, le projet vise à rendre les performances commerciales consultables dans un tableau de bord. Le besoin est de passer d’une table de transactions à une lecture synthétique des ventes et de leurs variations."
+        ]
+      },
+      {
+        "title": "Conception du tableau de bord",
+        "paragraphs": [
+          "Les pages regroupent des indicateurs clés, des filtres et des segments pour explorer les résultats selon différents axes. Les graphiques temporels facilitent l’analyse des tendances, tandis que les cartes et comparaisons régionales donnent une lecture géographique des performances."
+        ]
+      },
+      {
+        "title": "Résultat et apprentissages",
+        "paragraphs": [
+          "Le tableau de bord met en évidence des tendances saisonnières et des écarts régionaux dans le jeu de données. Il constitue un support pour explorer des hypothèses commerciales, sans attribuer à cet exercice un impact mesuré sur une entreprise réelle.",
+          "Ce travail renforce ma capacité à choisir des visualisations, organiser l’information et rendre des données consultables par des utilisateurs métier."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "othello.html",
+    "title": "Apprendre à jouer à Othello",
+    "category": "data",
+    "label": "Deep learning · Comparaison de modèles",
+    "description": "Une étude de réseaux MLP, LSTM et CNN pour prédire les coups d’Othello à partir des positions du plateau et comparer leurs performances en validation.",
+    "tags": [
+      "Python",
+      "Deep learning",
+      "CNN"
+    ],
+    "mark": "42,16 %",
+    "note": "Précision du CNN en validation",
+    "links": [
+      {
+        "url": "https://github.com/Warren27026/deeplearning2playothello",
+        "label": "Consulter le dépôt"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Objectif et données",
+        "paragraphs": [
+          "Le projet étudie la prédiction de coups au jeu Othello à partir de parties enregistrées. Il s’agit de représenter les états du plateau et de comparer plusieurs architectures de réseaux de neurones : MLP, LSTM et CNN."
+        ]
+      },
+      {
+        "title": "Démarche expérimentale",
+        "paragraphs": [
+          "Les étapes couvrent la préparation des données, la définition des réseaux et leur entraînement avec PyTorch. La comparaison permet d’examiner l’intérêt d’une représentation spatiale du plateau par rapport à d’autres formes d’entrée.",
+          "Le dépôt comprend également des outils de chargement des parties et un environnement permettant de faire jouer des modèles et de produire des traces de parties."
+        ]
+      },
+      {
+        "title": "Résultat et apprentissages",
+        "paragraphs": [
+          "Le CNN atteint une précision de 42,16 % sur l’ensemble de validation pour la prédiction de coups. Ce résultat mesure l’accord avec les coups de référence, pas le taux de victoire d’un agent.",
+          "Le projet m’a permis d’approfondir la préparation de données pour le deep learning et la comparaison d’architectures en distinguant la qualité de prédiction de la qualité du jeu."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "screendex.html",
+    "title": "ScreenDex",
+    "category": "web",
+    "label": "Développement mobile · Android",
+    "description": "Une application Android pour découvrir films, séries et anime, consulter leurs fiches et conserver une liste personnelle de contenus à regarder grâce aux données TMDB.",
+    "tags": [
+      "Kotlin",
+      "Jetpack Compose",
+      "API TMDB"
+    ],
+    "mark": "SD",
+    "note": "Application Android",
+    "links": [
+      {
+        "url": "https://github.com/Warren27026/ScreenDex",
+        "label": "Consulter le code"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Contexte et expérience utilisateur",
+        "paragraphs": [
+          "ScreenDex rassemble la découverte de contenus audiovisuels dans une interface Android écrite en Kotlin avec Jetpack Compose. L’application propose une navigation entre l’accueil, la recherche, la liste personnelle et le profil."
+        ]
+      },
+      {
+        "title": "Fonctionnalités développées",
+        "paragraphs": [
+          "L’intégration de TMDB permet de présenter des films, séries et anime populaires ou tendance, de rechercher des titres et d’ouvrir leurs fiches détaillées. Les contenus peuvent être ajoutés ou retirés d’une liste à regarder conservée localement.",
+          "Le code distingue les modèles de données, le dépôt d’accès à TMDB et les composants d’interface. Il gère des états de chargement et d’erreur, ainsi que le stockage des préférences et du profil."
+        ]
+      },
+      {
+        "title": "Apports techniques",
+        "paragraphs": [
+          "Le projet m’a permis de relier une API externe à une interface déclarative, de gérer la navigation entre écrans et d’organiser la persistance locale. L’enjeu est de proposer une consultation fluide malgré le chargement asynchrone des données."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "cityexplorer.html",
+    "title": "CityExplorer",
+    "category": "web",
+    "label": "Application web · Cartographie",
+    "mark": "CE",
+    "note": "Explorer autour de soi",
+    "tags": [
+      "Next.js",
+      "TypeScript",
+      "Leaflet",
+      "OpenStreetMap"
+    ],
+    "description": "Une application cartographique pour découvrir des lieux selon une ville, un rayon et des centres d’intérêt, avec recherche géographique et données OpenStreetMap.",
+    "links": [
+      {
+        "url": "https://github.com/Warren27026/cityexplorer",
+        "label": "Consulter le dépôt"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Besoin et parcours",
+        "paragraphs": [
+          "CityExplorer aide à découvrir des lieux autour d’un point de départ. L’utilisateur peut rechercher une ville avec autocomplétion ou choisir sa position, définir un rayon puis sélectionner des centres d’intérêt."
+        ]
+      },
+      {
+        "title": "Fonctionnalités et intégration",
+        "paragraphs": [
+          "L’application associe une carte Leaflet à une liste de résultats et interroge les données OpenStreetMap via Overpass. Les catégories comprennent notamment la musique, la lecture, le sport, l’art et la nature.",
+          "L’interface est développée avec Next.js, React et TypeScript. Le code gère les requêtes asynchrones, les états de chargement et les erreurs réseau, avec plusieurs points d’accès Overpass prévus en cas d’échec."
+        ]
+      },
+      {
+        "title": "Apports techniques",
+        "paragraphs": [
+          "Le projet m’a permis de connecter une interface à des données géographiques ouvertes, de synchroniser des filtres avec une carte et de structurer les données des lieux. Il pose aussi la question de la complétude des informations disponibles selon les zones."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "clinique-dentaire.html",
+    "title": "Gestion de clinique dentaire",
+    "category": "web",
+    "label": "Application métier · Django",
+    "mark": "CD",
+    "note": "Patients · Rendez-vous · Documents",
+    "tags": [
+      "Python",
+      "Django",
+      "SQLite",
+      "ReportLab"
+    ],
+    "description": "Une application Django regroupant dossiers patients, rendez-vous, documents PDF et tableaux de bord pour organiser les opérations courantes d’un cabinet dentaire.",
+    "links": [
+      {
+        "url": "https://github.com/Warren27026/clinique_dentaire",
+        "label": "Consulter le dépôt"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Contexte et objectif",
+        "paragraphs": [
+          "Cette application de gestion vise à centraliser les informations utilisées au quotidien dans un cabinet dentaire : dossiers patients, consultations, rendez-vous et documents administratifs. Elle sert de réalisation de développement full-stack Python/Django."
+        ]
+      },
+      {
+        "title": "Fonctionnalités réalisées",
+        "paragraphs": [
+          "L’application permet de créer et modifier des dossiers patients, de planifier des rendez-vous et de suivre leur statut. Le dépôt comprend également des modèles de devis pro forma, de bons d’assurance et de résultats d’examen.",
+          "Les vues et formulaires Django structurent les opérations métier, les templates composent l’interface, et ReportLab est utilisé pour les documents PDF. Un tableau de bord et l’administration Django complètent la gestion des données."
+        ]
+      },
+      {
+        "title": "Apports techniques",
+        "paragraphs": [
+          "Le projet m’a permis d’organiser un modèle de données relationnel, de développer des formulaires et des vues, puis de relier les informations saisies à des documents générés. La réalisation met en pratique la chaîne complète d’une application web avec base de données."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "conciergerie.html",
+    "title": "Gestion commerciale de conciergerie",
+    "category": "web",
+    "label": "Application métier · PHP & SQL",
+    "mark": "GC",
+    "note": "Clients · Commandes · Factures",
+    "tags": [
+      "PHP",
+      "SQL",
+      "PDO",
+      "Bootstrap"
+    ],
+    "description": "Un outil de gestion commerciale pour enregistrer les clients, composer des commandes multi-produits et produire des factures imprimables à partir des données stockées.",
+    "links": [
+      {
+        "url": "https://github.com/Warren27026/conciergerie",
+        "label": "Consulter le dépôt"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Contexte et parcours métier",
+        "paragraphs": [
+          "Le projet organise une chaîne de gestion allant du client à la facture. Il permet de consulter les clients et les commandes, puis de créer une commande rattachée à un client."
+        ]
+      },
+      {
+        "title": "Fonctionnalités développées",
+        "paragraphs": [
+          "Une commande est créée avant l’ajout de lignes de produits avec leurs quantités. Le prix appliqué est conservé dans chaque ligne afin de préserver l’historique, puis les sous-totaux et le total sont calculés pour la restitution.",
+          "La facture rassemble les coordonnées du client et le détail des produits. La page dispose d’un mode d’impression permettant également l’enregistrement PDF via le navigateur. Le code utilise PHP, PDO et des requêtes SQL ; Bootstrap structure l’interface."
+        ]
+      },
+      {
+        "title": "Apports techniques",
+        "paragraphs": [
+          "Cette réalisation m’a permis de traduire un parcours commercial en données relationnelles et en écrans liés. Les jointures et les lignes de commande montrent comment maintenir une cohérence entre catalogue, commande et document final."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "cyberquest.html",
+    "title": "CyberQuest VR",
+    "category": "xr",
+    "label": "Réalité virtuelle · Projet collectif",
+    "mark": "VR",
+    "note": "Explorer l’intérieur d’un ordinateur",
+    "tags": [
+      "Unity",
+      "C#",
+      "XR Interaction Toolkit"
+    ],
+    "description": "Une expérience VR représentant les composants d’un ordinateur sous forme de ville, avec exploration et jeu de remise en place d’instructions dans la mémoire.",
+    "links": [
+      {
+        "url": "https://github.com/Warren27026/CyberQuest",
+        "label": "Consulter le dépôt"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Concept et expérience",
+        "paragraphs": [
+          "CyberQuest représente l’intérieur d’un ordinateur sous la forme d’une ville à explorer en réalité virtuelle. Une introduction guide le joueur avant une phase de découverte et un mini-jeu autour de la mémoire RAM."
+        ]
+      },
+      {
+        "title": "Interactions et contribution",
+        "paragraphs": [
+          "Le projet comprend la téléportation et la manipulation d’objets avec XR Interaction Toolkit. Le jeu demande de remettre des instructions à leur emplacement, dans un temps limité, avec des retours visuels et sonores selon la réussite.",
+          "Dans ce projet collectif, ma contribution a notamment porté sur l’intégration musicale et le build pour casque. Le dépôt contient la gestion de l’introduction, des interactions, du chronomètre et des états de victoire ou de défaite."
+        ]
+      },
+      {
+        "title": "Apports du projet",
+        "paragraphs": [
+          "Le travail m’a permis d’aborder l’intégration d’une expérience Unity pour un dispositif immersif. Le son, le guidage et les retours d’action participent à la compréhension du parcours par le joueur."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "echoes-ar.html",
+    "title": "Echoes AR",
+    "category": "xr",
+    "label": "Réalité augmentée · Interaction mobile",
+    "mark": "AR",
+    "note": "Albums et contenus augmentés",
+    "tags": [
+      "Unity",
+      "C#",
+      "AR Foundation",
+      "Android"
+    ],
+    "description": "Un prototype de réalité augmentée autour d’albums musicaux, combinant reconnaissance d’images, contenus associés et exploration du suivi du visage sur mobile.",
+    "links": [
+      {
+        "url": "https://github.com/Warren27026/Echoes_AR",
+        "label": "Consulter le dépôt"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Concept et interaction",
+        "paragraphs": [
+          "Echoes AR explore une expérience musicale enrichie par la réalité augmentée. Le prototype associe des contenus à des images d’albums reconnues par la caméra et explore un mode fondé sur le suivi du visage."
+        ]
+      },
+      {
+        "title": "Réalisation technique",
+        "paragraphs": [
+          "Le gestionnaire d’albums utilise AR Foundation pour détecter une image de référence et lui associer un objet contenant les données de l’album. La visibilité du contenu est mise à jour selon l’état du suivi.",
+          "Le travail a également porté sur le face tracking et le build Android. La gestion des modes et du cycle de vie des objets AR fait partie des sujets d’intégration du prototype."
+        ]
+      },
+      {
+        "title": "Apports et état du projet",
+        "paragraphs": [
+          "Ce projet m’a permis de travailler sur l’articulation entre caméra, suivi spatial, objets Unity et interface mobile. Il est présenté comme un prototype d’interaction AR ; la compatibilité et le comportement des modes restent dépendants de l’appareil utilisé."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "projet_vocal.html",
+    "title": "Identifier une langue à partir de l’audio",
+    "category": "data",
+    "label": "Machine learning · Audio",
+    "image": "presentation_IA.PNG",
+    "description": "Un système de classification de courts extraits audio TEDx en quatre langues, fondé sur l’extraction de caractéristiques et la comparaison de modèles de machine learning.",
+    "tags": [
+      "Python",
+      "Librosa",
+      "Scikit-learn"
+    ],
+    "images": [
+      "presentation_IA.PNG",
+      "score_kaggle.PNG",
+      "randomForest.PNG",
+      "svm.PNG",
+      "mlp.PNG",
+      "GNB.PNG",
+      "Dummy.PNG"
+    ],
+    "links": [
+      {
+        "url": "https://github.com/Warren27026/Projet-data/tree/main/TPIA",
+        "label": "Voir le projet"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Problème et corpus",
+        "paragraphs": [
+          "L’objectif est de reconnaître la langue parlée dans des extraits audio de cinq à six secondes issus de conférences TEDx : anglais, français, arabe et japonais. Il s’agit d’une tâche de classification audio, distincte de la transcription de la parole."
+        ]
+      },
+      {
+        "title": "Traitement et comparaison des modèles",
+        "paragraphs": [
+          "Les caractéristiques audio sont extraites avec librosa, notamment les coefficients MFCC. Plusieurs familles de classifieurs sont étudiées : Gaussian Naive Bayes, SVM, Random Forest et MLP. L’optimisation des hyperparamètres et un vote majoritaire permettent de comparer différentes stratégies."
+        ]
+      },
+      {
+        "title": "Évaluation et apports",
+        "paragraphs": [
+          "L’évaluation mobilise l’accuracy, le F1-score et des matrices de confusion, avec une soumission des prédictions sur Kaggle. Les matrices aident à comprendre les confusions entre langues plutôt qu’à résumer le système par une seule mesure.",
+          "Le projet m’a permis de travailler sur la transformation d’un signal en variables exploitables et sur les difficultés de généralisation d’un modèle audio."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "projet-data-9.html",
+    "title": "Segmentation de clients",
+    "category": "data",
+    "label": "Machine learning · Clustering",
+    "image": "kmeans_clusters_final.png",
+    "description": "Une comparaison de K-means, de la classification hiérarchique et de DBSCAN pour segmenter des clients et interpréter leurs profils à l’aide de visualisations.",
+    "tags": [
+      "Python",
+      "Pandas",
+      "Scikit-learn"
+    ],
+    "images": [
+      "kmeans_clusters_final.png",
+      "elbow_method.png",
+      "kmeans_clusters_with_age.png",
+      "dbscan_clusters.png",
+      "gender_by_cluster_barplot.png",
+      "dendrogram.png"
+    ],
+    "links": [
+      {
+        "url": "https://github.com/Warren27026/Projet-data/tree/main/projet_9_Clustering",
+        "label": "Voir le projet"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Objectif et préparation",
+        "paragraphs": [
+          "Le projet explore une segmentation non supervisée de clients à partir de données démographiques et de comportements d’achat. La préparation comprend le nettoyage des variables et leur normalisation afin de limiter les effets d’échelle."
+        ]
+      },
+      {
+        "title": "Méthodes comparées",
+        "paragraphs": [
+          "Trois approches sont confrontées : K-means pour construire des groupes autour de centres, la classification ascendante hiérarchique pour explorer leur organisation et DBSCAN pour étudier les regroupements selon la densité.",
+          "La méthode du coude, les dendrogrammes et les projections servent à comparer les choix de paramètres et à interpréter les groupes obtenus."
+        ]
+      },
+      {
+        "title": "Livrables et apprentissages",
+        "paragraphs": [
+          "Les visualisations présentent les profils des groupes et la répartition de certaines caractéristiques. Cette lecture permet de formuler des hypothèses de segmentation marketing sans considérer automatiquement chaque groupe comme une cible commerciale validée.",
+          "Le projet renforce mes compétences en prétraitement, apprentissage non supervisé et présentation de résultats exploratoires."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "pc-advisor.html",
+    "title": "PC-Advisor",
+    "category": "web",
+    "label": "Développement web · Angular",
+    "image": "pc-advisor1.PNG",
+    "description": "Une application Angular de recommandation d’ordinateurs proposant des parcours adaptés au niveau de l’utilisateur, avec des filtres sur l’usage, les composants et le budget.",
+    "tags": [
+      "Angular",
+      "TypeScript",
+      "JSON"
+    ],
+    "images": [
+      "pc-advisor1.PNG",
+      "pc-advisor2.PNG",
+      "pc-advisor3.PNG",
+      "pc-advisor4.PNG"
+    ],
+    "links": [
+      {
+        "url": "https://pc-advisor.netlify.app/",
+        "label": "Voir le site"
+      },
+      {
+        "url": "https://github.com/Warren27026/PC-Advisor",
+        "label": "Voir le code"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Contexte et parcours utilisateur",
+        "paragraphs": [
+          "PC-Advisor aide à choisir un ordinateur en tenant compte des besoins et du niveau de connaissance de l’utilisateur. Trois parcours structurent l’expérience : Débutants, Connaisseurs et Éducatif."
+        ]
+      },
+      {
+        "title": "Fonctionnalités et réalisation",
+        "paragraphs": [
+          "Les filtres prennent en compte le processeur, la carte graphique, la mémoire, le stockage et le budget. Les données du catalogue sont structurées en JSON et exploitées par une interface Angular en TypeScript.",
+          "Le parcours éducatif explique le rôle des composants afin de rendre les recommandations compréhensibles. L’interface responsive permet de parcourir le contenu sur différents formats d’écran."
+        ]
+      },
+      {
+        "title": "Apports techniques",
+        "paragraphs": [
+          "Cette réalisation m’a permis de structurer une application Angular, de manipuler des données typées et de concevoir des parcours différents autour d’une même base de produits. Le travail d’interface vise à faciliter un choix technique pour un public qui ne maîtrise pas nécessairement le matériel."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "footix.html",
+    "title": "Footix",
+    "category": "web",
+    "label": "Développement web · Football",
+    "image": "footix2.PNG",
+    "description": "Un site consacré à l’histoire du football, avec navigation par compétition, palmarès et quiz pour rendre les données sportives accessibles et interactives.",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "images": [
+      "footix.PNG",
+      "quiz.PNG",
+      "footix3.PNG",
+      "quiztest.PNG"
+    ],
+    "links": [
+      {
+        "url": "https://github.com/Warren27026/Site_Competition_foot",
+        "label": "Consulter le dépôt"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Contexte et contenu",
+        "paragraphs": [
+          "Footix est un projet web autour d’un centre d’intérêt personnel : le football. Il rassemble des informations sur la Coupe du Monde, la Ligue des Champions, l’Euro et la CAN dans une structure commune."
+        ]
+      },
+      {
+        "title": "Interface et fonctionnalités",
+        "paragraphs": [
+          "Le travail comprend la conception du front-end, la navigation entre compétitions et la présentation des historiques et palmarès. Des quiz permettent au visiteur de tester ses connaissances et de prolonger la consultation par une interaction.",
+          "Les pages associent textes, tableaux et visuels. L’enjeu est de maintenir une organisation cohérente lorsque le volume d’informations varie d’une compétition à l’autre."
+        ]
+      },
+      {
+        "title": "Apprentissages",
+        "paragraphs": [
+          "Le projet m’a permis de pratiquer HTML, CSS et JavaScript sur un ensemble de pages et de réfléchir à la lisibilité de données sportives. Il associe structuration de contenu, responsive design et logique d’interaction."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "bankflow.html",
+    "title": "BankFlow",
+    "category": "software",
+    "label": "Application de bureau",
+    "image": "bank.PNG",
+    "description": "Une application de bureau Python/PyQt5 pour centraliser les profils clients, les opérations sur les comptes et l’historique des transactions, avec échanges CSV.",
+    "tags": [
+      "Python",
+      "PyQt5",
+      "JSON"
+    ],
+    "images": [
+      "bank.PNG",
+      "connexion.PNG"
+    ],
+    "links": [],
+    "sections": [
+      {
+        "title": "Contexte et fonctionnalités",
+        "paragraphs": [
+          "BankFlow est un projet de gestion bancaire permettant de créer, modifier et supprimer des profils clients, de réaliser des dépôts et retraits et de consulter l’historique des transactions."
+        ]
+      },
+      {
+        "title": "Interface et données",
+        "paragraphs": [
+          "L’interface est développée avec PyQt5 et propose des thèmes clair et sombre. Les données sont conservées en JSON ; l’import et l’export CSV facilitent les échanges avec d’autres outils.",
+          "Le filtrage et les statistiques intégrés donnent une vue synthétique des comptes et des opérations. Le projet comprend un travail de distribution sous forme d’exécutable Windows avec PyInstaller."
+        ]
+      },
+      {
+        "title": "Apports du projet",
+        "paragraphs": [
+          "Cette réalisation m’a permis de relier des événements d’interface à des règles métier, d’organiser des données persistantes et de proposer des fonctionnalités d’import/export. Elle constitue un exercice de développement d’application de bureau et de gestion d’état."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "projet-data-1.html",
+    "title": "Tableau de bord des ventes",
+    "category": "data",
+    "label": "Analyse de données · Excel",
+    "image": "projet1.PNG",
+    "description": "Un tableau de bord Excel sur les ventes Superstore, avec préparation des données, formules d’analyse, tableaux croisés dynamiques et segments de filtrage.",
+    "tags": [
+      "Excel",
+      "TCD",
+      "Visualisation"
+    ],
+    "images": [
+      "projet1.PNG"
+    ],
+    "links": [
+      {
+        "url": "https://github.com/Warren27026/Projet-data/tree/main/Projet_1_Analyse_des_Performances_ventes",
+        "label": "Voir le projet"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Besoin et données",
+        "paragraphs": [
+          "Le projet consiste à analyser les ventes du jeu de données Superstore selon les régions et les catégories. L’objectif est de transformer les données transactionnelles en indicateurs et graphiques faciles à explorer."
+        ]
+      },
+      {
+        "title": "Travail réalisé",
+        "paragraphs": [
+          "Après préparation des données, les calculs mobilisent des fonctions telles que SOMME.SI, MOYENNE, RECHERCHEV, INDEX et EQUIV. Des tableaux croisés dynamiques et des segments organisent l’analyse des ventes, des marges et des écarts entre régions."
+        ]
+      },
+      {
+        "title": "Livrable et apprentissages",
+        "paragraphs": [
+          "Le livrable est un tableau de bord interactif permettant de faire varier les filtres pour examiner les performances dans le jeu de données. Le projet consolide ma maîtrise des outils d’analyse Excel et du choix de représentations adaptées à des indicateurs commerciaux."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "projet-data-2.html",
+    "title": "Analyse des performances RH",
+    "category": "data",
+    "label": "Analyse exploratoire",
+    "image": null,
+    "description": "Une analyse exploratoire de données RH avec statistiques descriptives, distributions et détection de valeurs atypiques pour mieux comprendre la variabilité des observations.",
+    "tags": [
+      "Python",
+      "Pandas",
+      "Seaborn"
+    ],
+    "images": [],
+    "links": [
+      {
+        "url": "https://github.com/Warren27026/Projet-data/tree/main/Projet_2_Analyse_Performances_Employe",
+        "label": "Voir le projet"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Objectif de l’étude",
+        "paragraphs": [
+          "À partir d’un jeu de données HR Analytics, le projet examine la répartition des scores de performance et des heures travaillées. L’objectif est de décrire les données et d’identifier des observations à examiner, sans tirer de conclusions individuelles à partir d’une simple valeur atypique."
+        ]
+      },
+      {
+        "title": "Méthodes et visualisations",
+        "paragraphs": [
+          "Le traitement avec pandas comprend le calcul de moyennes, médianes, quartiles, variances et écarts-types. Les histogrammes, diagrammes en barres et boîtes à moustaches sont réalisés avec matplotlib et seaborn.",
+          "La règle de 1,5 fois l’écart interquartile sert à repérer les valeurs atypiques. Leur présence est interprétée dans le contexte du jeu de données plutôt que comme une erreur systématique."
+        ]
+      },
+      {
+        "title": "Apports du projet",
+        "paragraphs": [
+          "L’étude renforce ma pratique des statistiques descriptives, de la préparation de données et de la visualisation. Le livrable permet de comparer les distributions et d’expliquer les limites d’une analyse exploratoire."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "projet-data-10.html",
+    "title": "Prédiction de prix immobiliers",
+    "category": "data",
+    "label": "Machine learning · Régression",
+    "image": "xgboost.png",
+    "description": "Une étude de régression sur des données immobilières, de la préparation des variables à l’évaluation des prédictions avec plusieurs métriques complémentaires.",
+    "tags": [
+      "Python",
+      "Scikit-learn",
+      "Régression"
+    ],
+    "images": [
+      "prediction_maison.PNG"
+    ],
+    "links": [
+      {
+        "url": "https://github.com/Warren27026/Projet-data/tree/main/Projet10_Prediction_prix_maison",
+        "label": "Voir le projet"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Objectif",
+        "paragraphs": [
+          "Le projet cherche à estimer des prix immobiliers à partir des variables d’un jeu de données. Il permet de mettre en pratique une chaîne de régression et de comprendre les relations entre variables explicatives et cible."
+        ]
+      },
+      {
+        "title": "Démarche",
+        "paragraphs": [
+          "Les données sont préparées avec pandas, puis un modèle de régression linéaire est entraîné avec scikit-learn. Le travail couvre le nettoyage, la construction des variables et l’interprétation des coefficients du modèle."
+        ]
+      },
+      {
+        "title": "Évaluation et apprentissages",
+        "paragraphs": [
+          "Les prédictions sont examinées avec des métriques telles que R², RMSE et MAPE. Leur comparaison aide à distinguer la qualité d’ajustement de l’ampleur des erreurs.",
+          "Cet exercice m’a permis de travailler sur une démarche de modélisation de bout en bout et sur une restitution des résultats qui ne se limite pas à la prédiction d’une valeur."
+        ]
+      }
+    ]
+  }
+]
