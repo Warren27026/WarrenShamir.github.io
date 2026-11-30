@@ -123,7 +123,11 @@
           "Cette réalisation relie préparation de données, analyse financière et deep learning dans une même démarche expérimentale. Elle m’a permis de travailler sur le passage d’un jeu de données brut à une entrée de modèle et sur l’interprétation des résultats en équipe."
         ]
       }
-    ]
+    ],
+    "demo": {
+      "url": "https://huggingface.co/spaces/ENSIM/Prediction_Boursiere",
+      "label": "Voir l’interface"
+    }
   },
   {
     "file": "pipeline-financier.html",
@@ -337,7 +341,12 @@
           "Le projet m’a permis de connecter une interface à des données géographiques ouvertes, de synchroniser des filtres avec une carte et de structurer les données des lieux. Il pose aussi la question de la complétude des informations disponibles selon les zones."
         ]
       }
-    ]
+    ],
+    "demo": {
+      "url": "https://cityex.netlify.app/",
+      "label": "Voir le prototype",
+      "note": "Prototype web de l’interface cartographique."
+    }
   },
   {
     "file": "clinique-dentaire.html",
@@ -379,7 +388,11 @@
           "Le projet m’a permis d’organiser un modèle de données relationnel, de développer des formulaires et des vues, puis de relier les informations saisies à des documents générés. La réalisation met en pratique la chaîne complète d’une application web avec base de données."
         ]
       }
-    ]
+    ],
+    "demo": {
+      "url": "https://warren27026.pythonanywhere.com/",
+      "label": "Voir l’interface"
+    }
   },
   {
     "file": "conciergerie.html",
@@ -624,10 +637,6 @@
     ],
     "links": [
       {
-        "url": "https://pc-advisor.netlify.app/",
-        "label": "Voir le site"
-      },
-      {
         "url": "https://github.com/Warren27026/PC-Advisor",
         "label": "Voir le code"
       }
@@ -652,7 +661,11 @@
           "Cette réalisation m’a permis de structurer une application Angular, de manipuler des données typées et de concevoir des parcours différents autour d’une même base de produits. Le travail d’interface vise à faciliter un choix technique pour un public qui ne maîtrise pas nécessairement le matériel."
         ]
       }
-    ]
+    ],
+    "demo": {
+      "url": "https://pc-advisor.netlify.app/",
+      "label": "Voir l’interface"
+    }
   },
   {
     "file": "footix.html",
@@ -698,7 +711,11 @@
           "Le projet m’a permis de pratiquer HTML, CSS et JavaScript sur un ensemble de pages et de réfléchir à la lisibilité de données sportives. Il associe structuration de contenu, responsive design et logique d’interaction."
         ]
       }
-    ]
+    ],
+    "demo": {
+      "url": "https://footixx.netlify.app/",
+      "label": "Voir l’interface"
+    }
   },
   {
     "file": "bankflow.html",
