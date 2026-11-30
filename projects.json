@@ -81,7 +81,11 @@
           "Cette réalisation relie une analyse de données à une interface exploitable pour explorer et prioriser des contacts. Le travail porte autant sur la présentation et l’interprétation des résultats que sur la modélisation, en gardant visible la différence entre score de modèle et simulation exploratoire."
         ]
       }
-    ]
+    ],
+    "demo": {
+      "url": "https://warren-assurance-auto.streamlit.app/",
+      "label": "Voir la démo"
+    }
   },
   {
     "file": "prediction-boursiere.html",
